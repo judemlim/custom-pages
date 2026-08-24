@@ -1,0 +1,26 @@
+{
+  "name": "custom-pages",
+  "version": "1.0.0",
+  "description": "Kinde custom sign-in/sign-up page design (space theme)",
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "kinde",
+    "auth",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/react": "^19.0.7",
+    "@types/react-dom": "^19.0.3",
+    "eslint": "^9.25.1",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@kinde/infrastructure": "0.6.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.2.8"
+  }
+}
